@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" role="img" aria-labelledby="title desc">
+<title id="title">Tuğçe Özkaraaslan — Turning pixels into perception</title>
+<desc id="desc">A purple and midnight-blue banner with a playful stylized road, car, and computer vision detection frames.</desc>
+<defs>
+  <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101632"/><stop offset=".6" stop-color="#241A50"/><stop offset="1" stop-color="#652D6F"/></linearGradient>
+  <linearGradient id="road" x2="0" y2="1"><stop stop-color="#37476E"/><stop offset="1" stop-color="#171C38"/></linearGradient>
+  <linearGradient id="car" x2="1" y2=".8"><stop stop-color="#56E5DB"/><stop offset="1" stop-color="#7098FF"/></linearGradient>
+  <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#A7AFEA" stroke-opacity=".11"/></pattern>
+  <clipPath id="clip"><rect width="1200" height="330" rx="26"/></clipPath>
+</defs>
+<g clip-path="url(#clip)">
+<rect width="1200" height="330" fill="url(#bg)"/><rect width="1200" height="330" fill="url(#grid)"/>
+<circle cx="1095" cy="55" r="125" fill="#A855F7" opacity=".12"/><circle cx="1100" cy="305" r="143" fill="#22D3EE" opacity=".09"/>
+<path d="M0 305H600" stroke="#A78BFA" stroke-width="2" opacity=".4"/><path d="M0 309H465" stroke="#5EEAD4" stroke-width="3"/>
+<g font-family="system-ui,Segoe UI,Arial,sans-serif">
+  <rect x="63" y="42" width="218" height="30" rx="15" fill="#5EEAD4" fill-opacity=".13" stroke="#5EEAD4" stroke-opacity=".7"/>
+  <circle cx="80" cy="57" r="4" fill="#5EEAD4"/>
+  <text x="92" y="61" fill="#A7F3EE" font-size="13" font-weight="700" letter-spacing="1.2">HELLO, WORLD!</text>
+  <text x="60" y="135" fill="#F8FAFC" font-size="48" font-weight="750" letter-spacing="-1.6">Tuğçe Özkaraaslan</text>
+  <text x="63" y="182" fill="#C4B5FD" font-size="27" font-weight="650">Turning pixels into perception.</text>
+  <text x="64" y="220" fill="#E2E8F0" font-size="19">Computer Engineering · ADAS · Computer Vision</text>
+  <rect x="64" y="250" width="108" height="29" rx="8" fill="#F9A8D4" fill-opacity=".16"/><text x="118" y="269" text-anchor="middle" fill="#FBCFE8" font-size="12" font-weight="700">BUILD</text>
+  <rect x="182" y="250" width="108" height="29" rx="8" fill="#A78BFA" fill-opacity=".2"/><text x="236" y="269" text-anchor="middle" fill="#DDD6FE" font-size="12" font-weight="700">EXPERIMENT</text>
+  <rect x="300" y="250" width="108" height="29" rx="8" fill="#5EEAD4" fill-opacity=".13"/><text x="354" y="269" text-anchor="middle" fill="#99F6E4" font-size="12" font-weight="700">VALIDATE</text>
+</g>
+<g transform="translate(735 25)">
+  <rect x="0" y="0" width="395" height="280" rx="20" fill="#10182D" stroke="#A78BFA" stroke-opacity=".55" stroke-width="1.5"/>
+  <rect x="13" y="13" width="369" height="254" rx="13" fill="#151D38"/>
+  <path d="M14 104L66 52L103 95L168 37L235 92L289 56L381 100V154H14Z" fill="#282D55"/>
+  <circle cx="308" cy="61" r="17" fill="#F9A8D4" opacity=".9"/>
+  <path d="M14 148H381V251Q381 267 366 267H29Q14 267 14 251Z" fill="#23404B"/>
+  <path d="M173 134H223L366 267H29Z" fill="url(#road)"/>
+  <path d="M174 139L30 267 M223 139L366 267" stroke="#5EEAD4" stroke-width="3" stroke-linecap="round"/>
+  <path d="M198 143V166M198 180V210M198 229V263" stroke="#FDE68A" stroke-width="4" stroke-linecap="round"/>
+  <rect x="153" y="171" width="88" height="53" rx="6" fill="none" stroke="#5EEAD4" stroke-width="2" stroke-dasharray="5 3"/>
+  <path d="M163 207V195L174 180H220L231 195V207Q231 213 225 213H169Q163 213 163 207Z" fill="url(#car)"/>
+  <path d="M178 184H216L223 194H171Z" fill="#1B2746"/>
+  <rect x="165" y="204" width="14" height="5" rx="2" fill="#F0FDFA"/><rect x="215" y="204" width="14" height="5" rx="2" fill="#F0FDFA"/>
+  <rect x="169" y="213" width="10" height="6" rx="2" fill="#0B1326"/><rect x="215" y="213" width="10" height="6" rx="2" fill="#0B1326"/>
+  <rect x="153" y="153" width="74" height="18" rx="4" fill="#5EEAD4"/><text x="159" y="166" fill="#13213C" font-family="monospace" font-size="10" font-weight="700">CAR • ID 01</text>
+  <rect x="281" y="103" width="29" height="59" rx="5" fill="none" stroke="#F9A8D4" stroke-width="1.8"/>
+  <path d="M296 162V183" stroke="#F9A8D4" stroke-width="3"/>
+  <rect x="287" y="109" width="17" height="46" rx="5" fill="#0F172A"/>
+  <circle cx="295.5" cy="119" r="4.6" fill="#F87171"/><circle cx="295.5" cy="132" r="4.6" fill="#FBBF24"/><circle cx="295.5" cy="145" r="4.6" fill="#34D399"/>
+  <rect x="248" y="85" width="100" height="18" rx="4" fill="#F9A8D4"/><text x="254" y="98" fill="#391B44" font-family="monospace" font-size="10" font-weight="700">TRAFFIC LIGHT</text>
+  <text x="25" y="34" fill="#A5B4FC" font-family="monospace" font-size="10" letter-spacing="1">PERCEPTION LAB</text>
+  <circle cx="357" cy="30" r="4" fill="#5EEAD4"/><circle cx="369" cy="30" r="4" fill="#F9A8D4"/>
+</g>
+</g>
+</svg>
