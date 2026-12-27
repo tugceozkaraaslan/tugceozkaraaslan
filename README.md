@@ -19,7 +19,7 @@ I'm a final-year Computer Engineering student at **Zonguldak Bülent Ecevit Univ
 - 🚘 Building modular ADAS and visual perception pipelines
 - 🔬 Exploring object tracking, risk assessment and reproducible validation
 - 🧩 Designing maintainable software with clear contracts and meaningful tests
-- 🌍 Open to **2027 Erasmus+ traineeships** and software engineering internships in ADAS, AI and computer vision
+
 
 ## 🛠️ My tech playground
 
