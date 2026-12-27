@@ -8,9 +8,6 @@
   <a href="https://adas-risk-validation-lab-g5sj79qgrhrfza8xaqu54l.streamlit.app/"><img alt="Try my ADAS Lab" src="https://img.shields.io/badge/Try%20my%20ADAS%20Lab-FF4B4B?style=for-the-badge&amp;logo=streamlit&amp;logoColor=white"></a>
 </p>
 
-<p align="center">
-  <img alt="Open to 2027 Erasmus+ internships" src="https://img.shields.io/badge/Open%20to-2027%20Erasmus%2B%20Internships-0F766E?style=flat-square">
-</p>
 
 ## 👋 Hey, I'm Tuğçe!
 
@@ -119,7 +116,6 @@ I'm a final-year Computer Engineering student at **Zonguldak Bülent Ecevit Univ
 ---
 
 <p align="center">
-  <b>✨ Curious by nature. An engineer in progress.</b><br>
-  <sub>Let's build, experiment and learn something new.</sub><br><br>
+ 
   <a href="https://www.linkedin.com/in/tu%C4%9F%C3%A7e-%C3%B6-9513632b2">💬 Let's connect on LinkedIn</a>
 </p>
